@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3F0FF"/>
+      <stop offset="0.55" stop-color="#E2DAFF"/>
+      <stop offset="1" stop-color="#C9BFF2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g fill="#8B7FD4" opacity="0.35">
+    <rect x="60" y="50" width="18" height="18"/><rect x="96" y="86" width="12" height="12"/>
+    <rect x="1080" y="60" width="18" height="18"/><rect x="1030" y="110" width="12" height="12"/>
+    <rect x="150" y="220" width="14" height="14"/><rect x="1010" y="225" width="14" height="14"/>
+    <rect x="240" y="60" width="10" height="10"/><rect x="930" y="45" width="10" height="10"/>
+  </g>
+  <g fill="#6B5FA8" opacity="0.8">
+    <path d="M180 120l6 14 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z"/>
+    <path d="M1015 165l6 14 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z"/>
+  </g>
+  <text x="600" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="800" fill="#4A3F78" letter-spacing="4">SANJANA</text>
+  <text x="600" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" fill="#6B5FA8" letter-spacing="3">AI / ML  ·  FULL-STACK  ·  BUILDER</text>
+  <rect x="470" y="215" width="260" height="6" rx="3" fill="#8B7FD4"/>
+</svg>
