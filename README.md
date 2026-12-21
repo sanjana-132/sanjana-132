@@ -42,16 +42,6 @@
 
 ## 🧪 Projects
 
-| Project | What it is |
-| --- | --- |
-| [**FinVault AI**](https://github.com/sanjana-132/FinVault-AI) | AI-powered personal finance app: ML expense categorisation, OCR receipt scanning, budget monitoring and spending insights (Python, Flask, SQLite, Ollama/Gemma 3) |
-| [**GratiWall**](https://github.com/sanjana-132/GratiWall) | Campus appreciation platform: anonymous submissions, admin moderation, notifications and analytics (Next.js, React, TypeScript, Tailwind, Prisma) |
-| [**Flood Prediction ML**](https://github.com/sanjana-132/flood-prediction-ml) | Flood susceptibility prediction with Random Forest and XGBoost on climate + streamflow datasets |
-| [**ml-project**](https://github.com/sanjana-132/ml-project) | Machine learning environment setup and experiments |
-
----
-
-
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/sanjana-132/FinVault-AI"><img src="https://raw.githubusercontent.com/sanjana-132/FinVault-AI/main/assets/thumbnail.svg" alt="FinVault AI" width="100%" /></a></td>
