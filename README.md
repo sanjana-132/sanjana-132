@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sanjana-r-4b992332a"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-A99BE0?style=for-the-badge&labelColor=555555" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/CGPA-8.96%20%2F%2010-8B7FD4?style=for-the-badge&labelColor=555555" alt="CGPA 8.96/10" />
+  <img src="https://img.shields.io/badge/CGPA-8.96%20%28ongoing%29-8B7FD4?style=for-the-badge&labelColor=555555" alt="CGPA 8.96 (ongoing)" />
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 - 🌊 **Flood Prediction ML:** flood susceptibility prediction using Random Forest and XGBoost on climate and streamflow data
 - 🏆 **Hackathon participant** — building and shipping under time pressure
 - 💼 **Currently undertaking an internship**
-- 🎓 **CGPA 8.96/10** · B.Tech CSE (Core), Woxsen University (2028)
+- 🎓 **CGPA 8.96/10 (ongoing)** · B.Tech CSE (Core), Woxsen University (2028)
 
 ---
 
