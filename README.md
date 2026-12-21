@@ -3,11 +3,16 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sanjana-r-4b992332a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/sanjana-r-4b992332a"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-A99BE0?style=for-the-badge&labelColor=555555" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/CGPA-8.96%20%2F%2010-8B7FD4?style=for-the-badge&labelColor=555555" alt="CGPA 8.96/10" />
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&duration=2800&pause=900&color=6B5FA8&center=true&vCenter=true&width=700&height=40&lines=Building+towards+AI+%2F+ML+Engineering;Full-stack+apps+%2B+machine+learning;Turning+ideas+into+working+products" alt="typing intro" />
+</p>
+
+<p align="center">
+  <img src="./assets/contribution-strip.svg" alt="contribution strip" width="100%" />
 </p>
 
 ---
