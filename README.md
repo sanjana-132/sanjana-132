@@ -51,23 +51,35 @@
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Skills
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-E2DAFF?style=flat-square&logo=python&logoColor=4A3F78" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-E2DAFF?style=flat-square&logo=typescript&logoColor=4A3F78" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-E2DAFF?style=flat-square&logo=javascript&logoColor=4A3F78" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-E2DAFF?style=flat-square&logo=react&logoColor=4A3F78" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-E2DAFF?style=flat-square&logo=nextdotjs&logoColor=4A3F78" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Flask-E2DAFF?style=flat-square&logo=flask&logoColor=4A3F78" alt="Flask" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-E2DAFF?style=flat-square&logo=tailwindcss&logoColor=4A3F78" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/SQLite-E2DAFF?style=flat-square&logo=sqlite&logoColor=4A3F78" alt="SQLite" />
-  <img src="https://img.shields.io/badge/scikit--learn-E2DAFF?style=flat-square&logo=scikitlearn&logoColor=4A3F78" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/PyTorch-E2DAFF?style=flat-square&logo=pytorch&logoColor=4A3F78" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Pandas-E2DAFF?style=flat-square&logo=pandas&logoColor=4A3F78" alt="Pandas" />
-  <img src="https://img.shields.io/badge/HTML5-E2DAFF?style=flat-square&logo=html5&logoColor=4A3F78" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-E2DAFF?style=flat-square&logo=css3&logoColor=4A3F78" alt="CSS3" />
+  <img src="https://img.shields.io/badge/%3C%2F%3E-8B7FD4?style=for-the-badge&labelColor=3A2E66" alt="code" />
 </p>
+
+### 💻 Languages
+
+<img src="https://img.shields.io/badge/Python-E2DAFF?style=for-the-badge&logo=python&logoColor=4A3F78" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-E2DAFF?style=for-the-badge&logo=typescript&logoColor=4A3F78" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-E2DAFF?style=for-the-badge&logo=javascript&logoColor=4A3F78" alt="JavaScript" /> <img src="https://img.shields.io/badge/HTML5-E2DAFF?style=for-the-badge&logo=html5&logoColor=4A3F78" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-E2DAFF?style=for-the-badge&logo=css3&logoColor=4A3F78" alt="CSS3" />
+
+### 🎨 Frontend Development
+
+<img src="https://img.shields.io/badge/React-E2DAFF?style=for-the-badge&logo=react&logoColor=4A3F78" alt="React" /> <img src="https://img.shields.io/badge/Next.js-E2DAFF?style=for-the-badge&logo=nextdotjs&logoColor=4A3F78" alt="Next.js" /> <img src="https://img.shields.io/badge/Tailwind_CSS-E2DAFF?style=for-the-badge&logo=tailwindcss&logoColor=4A3F78" alt="Tailwind CSS" />
+
+### ⚙️ Backend & Frameworks
+
+<img src="https://img.shields.io/badge/Flask-E2DAFF?style=for-the-badge&logo=flask&logoColor=4A3F78" alt="Flask" /> <img src="https://img.shields.io/badge/Node.js-E2DAFF?style=for-the-badge&logo=nodedotjs&logoColor=4A3F78" alt="Node.js" /> <img src="https://img.shields.io/badge/Prisma-E2DAFF?style=for-the-badge&logo=prisma&logoColor=4A3F78" alt="Prisma" />
+
+### 🗄️ Databases
+
+<img src="https://img.shields.io/badge/SQLite-E2DAFF?style=for-the-badge&logo=sqlite&logoColor=4A3F78" alt="SQLite" />
+
+### 🤖 AI / ML & APIs
+
+<img src="https://img.shields.io/badge/scikit--learn-E2DAFF?style=for-the-badge&logo=scikitlearn&logoColor=4A3F78" alt="scikit-learn" /> <img src="https://img.shields.io/badge/PyTorch-E2DAFF?style=for-the-badge&logo=pytorch&logoColor=4A3F78" alt="PyTorch" /> <img src="https://img.shields.io/badge/Pandas-E2DAFF?style=for-the-badge&logo=pandas&logoColor=4A3F78" alt="Pandas" /> <img src="https://img.shields.io/badge/XGBoost-E2DAFF?style=for-the-badge" alt="XGBoost" /> <img src="https://img.shields.io/badge/DistilBERT-E2DAFF?style=for-the-badge" alt="DistilBERT" /> <img src="https://img.shields.io/badge/Gemma_3-E2DAFF?style=for-the-badge" alt="Gemma 3" /> <img src="https://img.shields.io/badge/Ollama-E2DAFF?style=for-the-badge" alt="Ollama" />
+
+### 🛠️ Tools & Deployment
+
+<img src="https://img.shields.io/badge/Git-E2DAFF?style=for-the-badge&logo=git&logoColor=4A3F78" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-E2DAFF?style=for-the-badge&logo=github&logoColor=4A3F78" alt="GitHub" />
 
 ---
 
