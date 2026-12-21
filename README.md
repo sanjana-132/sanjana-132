@@ -40,25 +40,6 @@
 
 ---
 
-## 🧪 Projects
-
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/sanjana-132/FinVault-AI"><img src="https://raw.githubusercontent.com/sanjana-132/FinVault-AI/main/assets/thumbnail.svg" alt="FinVault AI" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/sanjana-132/GratiWall"><img src="https://raw.githubusercontent.com/sanjana-132/GratiWall/main/assets/thumbnail.svg" alt="GratiWall" width="100%" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/sanjana-132/flood-prediction-ml"><img src="https://raw.githubusercontent.com/sanjana-132/flood-prediction-ml/main/assets/thumbnail.svg" alt="Flood Prediction ML" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/sanjana-132/ml-project"><img src="https://raw.githubusercontent.com/sanjana-132/ml-project/main/assets/thumbnail.svg" alt="ML Project" width="100%" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/sanjana-132/cloud-lab"><img src="https://raw.githubusercontent.com/sanjana-132/cloud-lab/main/assets/thumbnail.svg" alt="Cloud Lab" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/sanjana-132/REPOREADY"><img src="https://raw.githubusercontent.com/sanjana-132/REPOREADY/main/assets/thumbnail.svg" alt="RepoReady" width="100%" /></a></td>
-</tr>
-</table>
-
----
-
 ## 🛠️ Tech Stack & Skills
 
 <p align="center">
